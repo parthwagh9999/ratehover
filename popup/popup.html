@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>RateHover</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <div class="brand-icon"><strong style="font-size:14px">⇄</strong></div>
+        <div><h1>RateHover</h1><span class="sub">Currency, Recipe &amp; Unit Converter</span></div>
+      </div>
+      <div class="row" style="gap:4px">
+        <select class="input" id="homeCur" title="Home currency" style="width:86px;padding:5px 8px"></select>
+        <button class="btn btn-ghost" id="restoreCurBtn" title="Restore default currency (INR)" style="padding:4px 7px;font-size:11px">Default</button>
+      </div>
+    </header>
+
+    <section class="card col">
+      <div class="row">
+        <span class="section-label" style="margin:0;white-space:nowrap">Quick Currency</span>
+        <div class="row" style="gap:6px;flex-shrink:0">
+          <span id="fxMeta" style="font-size:10.5px;color:var(--muted);white-space:nowrap">Fallback</span>
+          <button class="btn btn-ghost" id="fxBtn" style="padding:2px 8px;font-size:11px;white-space:nowrap">Refresh FX</button>
+        </div>
+      </div>
+      <div class="row" style="gap:6px">
+        <input class="input" id="amtInp" type="number" value="100" style="width:82px">
+        <select class="input" id="fromCur" style="width:84px;padding:7px 6px"></select>
+        <button class="btn icon-btn" id="swapCurBtn" title="Swap currencies" style="flex-shrink:0">⇄</button>
+        <strong class="pill accent tabular" id="convOut" style="font-size:12.5px;white-space:nowrap">--</strong>
+      </div>
+    </section>
+
+    <section class="card col">
+      <span class="section-label" style="margin:0">Quick Unit &amp; Recipe Converter</span>
+      <div class="row">
+        <input class="input" id="uVal" type="number" value="100" style="width:76px">
+        <select class="input" id="uMode">
+          <option value="f_c">°F → °C</option>
+          <option value="c_f">°C → °F</option>
+          <option value="lb_kg">lb → kg</option>
+          <option value="kg_lb">kg → lb</option>
+          <option value="oz_g">oz → g</option>
+          <option value="g_oz">g → oz</option>
+          <option value="mi_km">mi → km</option>
+          <option value="km_mi">km → mi</option>
+          <option value="in_cm">in → cm</option>
+          <option value="cm_in">cm → in</option>
+          <option value="ft_m">ft → m</option>
+          <option value="m_ft">m → ft</option>
+          <option value="ml_cup">ml → cup</option>
+          <option value="cup_ml">cup → ml</option>
+          <option value="ml_floz">ml → fl oz</option>
+          <option value="floz_ml">fl oz → ml</option>
+          <option value="l_floz">L → fl oz</option>
+          <option value="tbsp_ml">tbsp → ml</option>
+          <option value="tsp_ml">tsp → ml</option>
+        </select>
+        <strong class="pill accent tabular" id="uOut" style="font-size:12.5px;white-space:nowrap">--</strong>
+      </div>
+    </section>
+
+    <section class="card col">
+      <div class="row">
+        <span class="section-label" style="margin:0">Which Pack Is Cheaper?</span>
+        <button class="btn btn-ghost" id="resetPackBtn" style="padding:2px 8px;font-size:11px">Reset Packs</button>
+      </div>
+      <div class="row">
+        <input class="input" id="p1" type="number" step="0.01" placeholder="Pack A Price">
+        <input class="input" id="q1" type="number" step="0.01" placeholder="Size (g/ml)">
+      </div>
+      <div class="row">
+        <input class="input" id="p2" type="number" step="0.01" placeholder="Pack B Price">
+        <input class="input" id="q2" type="number" step="0.01" placeholder="Size (g/ml)">
+      </div>
+      <div class="pill muted" id="packVerdict" style="justify-content:center">Enter both packs to compare value</div>
+    </section>
+
+    <footer class="footer">
+      <span>Highlight any price or unit on a page</span>
+      <button class="btn btn-ghost" id="resetAllBtn" style="padding:4px 8px;font-size:11px">Reset All</button>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
