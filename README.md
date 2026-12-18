@@ -6,6 +6,16 @@
 
 ![RateHover Preview](docs/preview.png)
 
+## What It Can Do (Screenshots)
+
+| 1. Inline Hover Conversion | 2. Multi-Currency Converter |
+| :---: | :---: |
+| ![1. Inline Hover Conversion](docs/01-overview.png)<br>_Select prices, temperatures, weights, or lengths on any webpage to convert instantly._ | ![2. Multi-Currency Converter](docs/02-action.png)<br>_Convert live currencies cleanly with offline cached exchange rates._ |
+
+| 3. Unit & Pack Value Comparator | 4. Live FX Refresh & Reset |
+| :---: | :---: |
+| ![3. Unit & Pack Value Comparator](docs/03-controls.png)<br>_Compare Pack A vs Pack B price-per-unit to spot the better deal._ | ![4. Live FX Refresh & Reset](docs/04-result.png)<br>_Refresh cached rates with 1 click or clear inputs._ |
+
 ## Overview
 Highlight prices, recipes, or measurements on any webpage for instant currency and unit conversions. Built using `Toolbar Action Popup, Content Script Page Integration, Background Service Worker` with `chrome.storage.local` persistence and zero external dependencies.
 
@@ -56,6 +66,10 @@ content/
   rate_tooltip.js
 docs/
   preview.png
+  01-overview.png
+  02-action.png
+  03-controls.png
+  04-result.png
 icons/
   icon128.png
   icon16.png
